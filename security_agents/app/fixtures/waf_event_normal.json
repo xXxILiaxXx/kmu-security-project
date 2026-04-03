@@ -1,0 +1,46 @@
+{
+  "transaction": {
+    "client_ip": "172.18.0.1",
+    "time_stamp": "Mon Mar 30 13:02:24 2026",
+    "server_id": "73aed1eb549aacff06937f7b8b1323ab9f5f6cd8",
+    "client_port": 61540,
+    "host_ip": "172.18.0.3",
+    "host_port": 8080,
+    "unique_id": "177487574400.000001",
+    "request": {
+      "method": "GET",
+      "http_version": 1.1,
+      "uri": "/me",
+      "headers": {
+        "User-Agent": "Mozilla/5.0",
+        "Referer": "http://localhost:8080/docs",
+        "Origin": "http://localhost:8080",
+        "Accept": "application/json",
+        "Connection": "keep-alive",
+        "Host": "localhost:8080",
+        "Authorization": "Bearer normal.jwt.token.example"
+      }
+    },
+    "response": {
+      "body": "",
+      "http_code": 200,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 30 Mar 2026 13:02:24 GMT",
+        "Content-Length": "33",
+        "Content-Type": "application/json",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Headers": "*"
+      }
+    },
+    "producer": {
+      "modsecurity": "ModSecurity v3.0.14 (Linux)",
+      "connector": "ModSecurity-nginx v1.0.4",
+      "secrules_engine": "Enabled",
+      "components": [
+        "OWASP_CRS/3.3.8"
+      ]
+    },
+    "messages": []
+  }
+}

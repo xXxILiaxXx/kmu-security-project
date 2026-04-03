@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Logs / local data
+*.log
+
+# Local runtime data
+security_agents/data/*.jsonl
+
+# Shared runtime artifacts
+shared/blocklist.txt
+
+# Optional: keep screenshots if needed
+# shared/Pasted Graphic 9.png

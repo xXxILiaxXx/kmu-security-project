@@ -1,0 +1,55 @@
+{
+  "transaction": {
+    "client_ip": "192.168.65.1",
+    "time_stamp": "Mon Mar 30 12:09:13 2026",
+    "server_id": "ae5b9edff62ef68defa10fa8ac16c2ae46708490",
+    "client_port": 53390,
+    "host_ip": "172.18.0.3",
+    "host_port": 8080,
+    "unique_id": "177487255369.808351",
+    "request": {
+      "method": "GET",
+      "http_version": 1.1,
+      "uri": "/purchases",
+      "headers": {
+        "Host": "127.0.0.1:8080",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsImtpZCI6IicgYW5kIDE9MCB1bmlvbiBzZWxlY3QgJ2FueXRoaW5nIiwidHlwIjoiSldUIn0.eyJ1c2VybmFtZSI6ImJvYiIsImlhdCI6MTc3NDg3MjU1MywiZXhwIjoxODA2NDA4NTUzfQ.qiXsknJKzBy70RmQEaXvPenolC3WePhx6wItop9XHzI",
+        "User-Agent": "python-requests/2.32.5",
+        "Accept-Encoding": "gzip, deflate",
+        "Accept": "*/*",
+        "Connection": "keep-alive",
+        "Content-Type": "application/json"
+      }
+    },
+    "response": {
+      "body": "",
+      "http_code": 200,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 30 Mar 2026 12:09:13 GMT",
+        "Content-Length": "122",
+        "Content-Type": "application/json",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Headers": "*"
+      }
+    },
+    "producer": {
+      "modsecurity": "ModSecurity v3.0.14 (Linux)",
+      "connector": "ModSecurity-nginx v1.0.4",
+      "secrules_engine": "Enabled",
+      "components": [
+        "OWASP_CRS/3.3.8"
+      ]
+    },
+    "messages": [
+      {
+        "message": "Host header is a numeric IP address",
+        "details": {
+          "ruleId": "920350",
+          "severity": "4",
+          "data": "127.0.0.1:8080"
+        }
+      }
+    ]
+  }
+}
